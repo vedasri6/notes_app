@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Notes</title>
+</head>
+<body>
+  <h1>Notes</h1>
+  <form method="POST">
+    <input type="text" name="note" placeholder="Write a note..." required>
+    <button type="submit">Save</button>
+  </form>
+  <ul>
+    {% for note in notes %}
+      <li>{{ note["text"] }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
+
+
